@@ -8,7 +8,7 @@ An ESP32-based spatial awareness belt/assistant for visually impaired users, com
 | :---: | :---: |
 | ![Schematic & Wiring Diagram](<Schematic & Wiring Diagram.png>) | ![Prototype Demonstration](<Prototype%20Demonstration.png>) |
 
-*(If any preview fails to render, rename the files to `schematic.png` and `prototype.png` without spaces/`&`.)*
+
 
 ## Alert Mapping (<= 80 cm)
 - **Front obstacle:** `1200 Hz` on both channels; beep period mapped `60–250 ms` by distance.
